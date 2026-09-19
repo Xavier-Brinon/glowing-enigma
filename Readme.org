@@ -92,7 +92,7 @@ order during the same session.
 We could inject some of the 4 personas config into the *opsx*
 different configuration files.
 ** update the claude.md file
-I ask claude to update it's [[file:CLAUDE.md][claude.md]] file accordingly.
+I ask claude to update it's [[file:AGENTS.md][AGENTS.md]] file accordingly.
 * Step 3: Scaffold and pipes
 ** opsx:new
 Let's start with creating the basic scaffold for the project.
