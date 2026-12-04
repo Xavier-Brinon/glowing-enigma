@@ -226,7 +226,7 @@ each with a fix:
   // ❌ BAD - [explanation]
   function myBadPattern() { ... }
   ,#+end_src
-  
+
   ,*Fix:*
 
   ,#+begin_src typescript
@@ -293,7 +293,8 @@ In Org-mode, use a =SOLUTION= drawer to collapse the answer:
   ,#+end_src
 #+end_src
 
-*Exercise types to include (pick from these):*
+*** Exercise types to include
+Pick from these:
 
 | Type       | Description                                | Example                              |
 |------------+--------------------------------------------+--------------------------------------|
@@ -523,7 +524,7 @@ it correctly, debug issues related to it, and recognise anti-patterns.
 
 -----
 
-*This style guide itself should evolve.* When a new teaching
-document introduces a particularly effective technique (a new type of
-exercise, a better visual format, etc.), update this guide to capture
-it.
+** This style guide itself should evolve
+When a new teaching document introduces a particularly effective
+technique (a new type of exercise, a better visual format, etc.), update
+this guide to capture it.

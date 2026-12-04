@@ -645,6 +645,7 @@ broadening documents, assessments, and spaced repetition.
 
 -----
 
-*This style guide itself should evolve.* When a new Go Deeper pair
-introduces a particularly effective technique (a new question type,
-a better assessment structure, etc.), update this guide to capture it.
+** This style guide itself should evolve
+When a new Go Deeper pair introduces a particularly effective technique
+(a new question type, a better assessment structure, etc.), update this
+guide to capture it.

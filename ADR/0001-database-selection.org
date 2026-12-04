@@ -23,8 +23,7 @@ The constraints are:
 
 * Options Considered
 
-**node:sqlite — Node.js built-in module (experimental, Node 22.5+)**
-
+** node:sqlite, the Node.js built-in module
 Pros:
 - Built into Node.js runtime (no external dependencies)
 - Synchronous API, similar in style to better-sqlite3
@@ -35,8 +34,7 @@ Cons:
 - Limited documentation and community examples compared to mature libraries
 - Requires Node.js 22.5 or later
 
-**sqlite3 — npm package (TryGhost/node-sqlite3)**
-
+** sqlite3, the npm package (TryGhost/node-sqlite3)
 Pros:
 - Mature, widely used in the npm ecosystem
 - Large community and many tutorials available
@@ -47,8 +45,7 @@ Cons:
 - Heavier native build step (node-gyp, Python dependency)
 - More boilerplate for simple CRUD operations
 
-**better-sqlite3**
-
+** better-sqlite3
 Pros:
 - Synchronous API — simpler code, no callbacks or promise chains
 - Best-in-class performance for single-user / low-concurrency workloads
@@ -89,8 +86,7 @@ The decision was made because:
    (like sqlite3 promises) if the application grows beyond the simple
    personal use case.
 
-**Why not node:sqlite?**
-
+** Why not node:sqlite
 The built-in =node:sqlite= module has an appealing zero-dependency
 story, but it is still marked experimental (stability index 1). For a
 project we want to run reliably day-to-day, depending on an unstable
@@ -98,8 +94,7 @@ API is a risk. If =node:sqlite= stabilises in a future Node LTS,
 migrating from better-sqlite3 would be straightforward since both use
 synchronous APIs.
 
-**Why not sqlite3 (npm)?**
-
+** Why not sqlite3 (npm)
 The =sqlite3= npm package uses a callback-based API. Wrapping every
 call in promises to get async/await adds boilerplate that
 better-sqlite3 avoids entirely. For a single-user local app, the async
@@ -107,21 +102,18 @@ model provides no concurrency benefit — it only adds complexity.
 
 * Consequences
 
-**Positive**
-
+** Positive
 - Simpler, more readable code with synchronous API
 - Better developer experience with TypeScript support
 - Excellent performance for simple query operations
 - No callback hell or promise chaining complexity
 
-**Negative**
-
+** Negative
 - External library dependency (added to package.json)
 - Synchronous operation blocks the event loop (minor issue for this
   use case)
 
-**Mitigations**
-
+** Mitigations
 - The external dependency is trivial to manage (single package,
   well-maintained)
 - The project is intended for personal use, not high-traffic

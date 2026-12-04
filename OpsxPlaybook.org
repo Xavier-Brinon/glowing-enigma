@@ -136,8 +136,7 @@ OPSX conventions:
 
 *** Two paths forward
 
-*Path A — Manual persona switching alongside OPSX (low effort)*
-
+**** Path A: manual persona switching alongside OPSX
 Keep both systems. Use OPSX for command structure and artifact
 tracking. When a role needs deep domain context, paste the relevant
 sections of the persona file into your conversation message rather
@@ -150,8 +149,7 @@ You: /opsx:continue
 
 Low setup cost, but you lose the clean role separation.
 
-*Path B — Port the personas into the OPSX config (proper integration)*
-
+**** Path B: port the personas into the OPSX config
 Extract what each persona knows into the right OPSX-managed locations:
 
 1. *Project-agnostic rules* (coding standards, TDD discipline, review
@@ -238,7 +236,7 @@ Choose the pattern that matches your situation.
 
 ** Pattern 1: Quick Feature
 
-*When to use*: you know what you want to build and just need to
+When to use: you know what you want to build and just need to
 execute. Small to medium features, bug fixes, straightforward
 changes.
 
@@ -267,7 +265,7 @@ AI:   ✓ Merged specs  ✓ Archived change
 
 ** Pattern 2: Exploratory
 
-*When to use*: requirements are unclear, you need to investigate
+When to use: requirements are unclear, you need to investigate
 the codebase first, or you want to validate each artifact before
 continuing. Performance optimisation, debugging, architectural
 decisions.
@@ -305,7 +303,7 @@ AI:   Creating specs...
 
 ** Pattern 3: Parallel Changes
 
-*When to use*: working on multiple independent features, handling
+When to use: working on multiple independent features, handling
 urgent interrupts, or collaborating across branches.
 
 #+begin_example
@@ -504,20 +502,6 @@ graph:
 After each artifact, review it. Edit if something is off. Then
 call =/opsx:continue= again.
 
-*Choosing between the two strategies*:
-
-| Situation                                 | Use              |
-|-------------------------------------------+------------------|
-| Clear requirements, ready to build        | =/opsx:ff=       |
-| Exploring, want to review each step       | =/opsx:continue= |
-| Want to iterate on proposal before specs  | =/opsx:continue= |
-| Time pressure, need to move fast          | =/opsx:ff=       |
-| Complex change, want fine-grained control | =/opsx:continue= |
-
-*Rule of thumb*: if you can describe the full scope upfront,
-use =/opsx:ff=. If you are figuring it out as you go, use
-=/opsx:continue=.
-
 *Best practices*:
 - Read each artifact as it is created. Fix issues immediately.
 - If the AI misunderstood something, edit the artifact and re-run
@@ -527,6 +511,19 @@ use =/opsx:ff=. If you are figuring it out as you go, use
   #+begin_src bash
   openspec status --change "my-feature-name"
   #+end_src
+
+*** Choosing between the two strategies
+| Situation                                 | Use              |
+|-------------------------------------------+------------------|
+| Clear requirements, ready to build        | =/opsx:ff=       |
+| Exploring, want to review each step       | =/opsx:continue= |
+| Want to iterate on proposal before specs  | =/opsx:continue= |
+| Time pressure, need to move fast          | =/opsx:ff=       |
+| Complex change, want fine-grained control | =/opsx:continue= |
+
+Rule of thumb: if you can describe the full scope upfront,
+use =/opsx:ff=. If you are figuring it out as you go, use
+=/opsx:continue=.
 
 ** Understanding Delta Specs
 :PROPERTIES:

@@ -2,7 +2,7 @@
 #+author: Claude Code
 #+date: [2026-02-20]
 #+startup: indent
-#+OPTIONS: toc:3
+#+options: toc:3
 
 *Example Sources*:
 - =src/lib/db.ts= :: synchronous SQLite connection using =DatabaseSync=
@@ -1442,4 +1442,5 @@ actually running any disposers).
 
 -----
 
-*Questions or suggestions?* File an issue or submit a PR to improve this guide!
+** Questions or suggestions
+File an issue or submit a PR to improve this guide!

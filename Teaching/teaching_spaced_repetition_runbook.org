@@ -456,4 +456,5 @@ follow the same hybrid pattern.
 
 -----
 
-*Questions or suggestions?* File an issue or submit a PR to improve this guide!
+** Questions or suggestions
+File an issue or submit a PR to improve this guide!

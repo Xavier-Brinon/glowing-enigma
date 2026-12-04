@@ -3,7 +3,7 @@
 #+date: [2026-02-21]
 #+startup: indent
 #+startup: showall
-#+OPTIONS: toc:3
+#+options: toc:3
 
 *Prerequisites*:
 - [[./teaching_explicit_resource_management.org][Explicit Resource Management: =using= and =await using=]]
@@ -1377,7 +1377,7 @@ ran), and the new stack is unreachable. (3) Unlike Rust's compile-time
 move semantics, JavaScript's =.move()= is a runtime-only convention
 with no language enforcement.
 
-*Compared to Rust:* Rust's move semantics are enforced by the
+Compared to Rust: Rust's move semantics are enforced by the
 compiler — using a moved-from value is a compile error.
 =DisposableStack.move()= is a library-level convention. It solves the
 same problem (ownership transfer) but with weaker guarantees.
@@ -1657,7 +1657,7 @@ enough that each concept maps cleanly.
 A good analogy should have three distinct mappings — one per concept —
 and not break down when examined closely. Example:
 
-*The Library Study Room*: You check out a textbook, then a
+The Library Study Room: You check out a textbook, then a
 calculator, then headphones from the library desk. The checkout rule
 (=using=) means everything is automatically returned when you leave
 the room — you cannot forget. You return items in reverse order
@@ -1929,4 +1929,5 @@ This assessment tested understanding across six cognitive levels:
 
 -----
 
-*Questions or suggestions?* File an issue or submit a PR to improve this guide!
+** Questions or suggestions
+File an issue or submit a PR to improve this guide!
